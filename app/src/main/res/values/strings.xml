@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">NewYearCountdown</string>
+    <string name="countdown_format">Until the new %d Year there are:\n%d days\n%d hours\n%d minutes\n%d seconds</string>
+    <string name="let_it_snow">Let it snow</string>
+</resources>
